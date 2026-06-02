@@ -2,20 +2,21 @@
 
 namespace App\Controllers;
 
+use App\Models\ProductModel; 
+
 class Home extends BaseController
 {
+
+     protected $productModel;
+
+     function __construct(){
+    $this->productModel = new ProductModel();
+}
+
     public function index()
     {
-        return view('v_home');
-    }
-
-    public function produk()
-    {
-        return view('v_produk');
-    }
-
-    public function keranjang()
-    {
-        return view('v_keranjang');
-    }
+     return view('v_home', [
+	'products' => $this->productModel->findAll()
+   ]);
+}
 }

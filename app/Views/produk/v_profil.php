@@ -18,7 +18,7 @@
                 </div>
                 <div class="row mb-3">
                     <div class="col-lg-3 col-md-4 label">Email</div>
-                    <div class="col-lg-9 col-md-8"><?= $email ?></div>
+                    <div class="col-lg-9 col-md-8"><?= $emaill ?></div>
                 </div>
                 <div class="row mb-3">
                     <div class="col-lg-3 col-md-4 label">Waktu Login</div>
