@@ -29,6 +29,19 @@ if (session()->get('role') == 'admin') {
  <?php
 }
 ?>
-    </ul>
+
+<li class="nav-item">
+    <a class="nav-link <?php echo (uri_string() == 'history') ? "" : "collapsed" ?>" href="history">
+        <i class="bi bi-person"></i>
+        <span>History</span>
+    </a>
+</li><!-- End History Nav -->
+
+<li class="nav-item">
+            <a class="nav-link <?php echo (uri_string() == 'profile') ? "" : "collapsed" ?>" href="profile">
+                <i class="bi bi-person-badge"></i>
+                <span>Profile</span>
+            </a>
+        </li><!-- End Profile Nav -->
 
 </aside><!-- End Sidebar-->

@@ -2,7 +2,7 @@
 <?= $this->section('content') ?>
 
 <?php
-// Inisialisasi variabel untuk Form Helper agar tidak error "Undefined Variable"
+
 $username = [
     'name' => 'username',
     'id' => 'username',
